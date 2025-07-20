@@ -1,0 +1,40 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+.header {
+  background-color: blueviolet;
+  padding: 10px 20px;
+  font-family: Arial, sans-serif;
+  white-space: normal; /* Allow wrapping on small screens */
+}
+
+.header_icons {
+  display: flex;
+  flex-wrap: wrap; /* Allow wrapping on small screens */
+  gap: 20px;
+  justify-content: center;
+}
+
+.header_icons i {
+  margin-right: 5px;
+  color: #0b0b0b;
+  font-size: 1.2rem;
+}
+
+/* Responsive: Stack icons vertically on very small screens */
+@media screen and (max-width: 480px) {
+  .header_icons {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header_icons i {
+    margin-right: 0.5rem;
+  }
+}
