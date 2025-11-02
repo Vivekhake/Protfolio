@@ -13,13 +13,18 @@
 }
 
 .profile-img img {
-  width: 180px;
-  height: 180px;
+  width: 192px;
+  height: 228px;
   object-fit: cover;
-  border-radius: 50%;
+  bottom: 5rem;
+  border-radius: 35rem;
   border: 5px solid #38bdf8;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
   transition: transform 0.4s ease;
+  -webkit-border-radius: 35rem;
+  -moz-border-radius: 35rem;
+  -ms-border-radius: 35rem;
+  -o-border-radius: 35rem;
 }
 
 .profile-img img:hover {
